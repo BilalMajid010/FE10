@@ -11,8 +11,6 @@ body {
     color: #222;
 }
 
-input,
-select,
-button {
+input, select, button {
     font-family: inherit;
 }
